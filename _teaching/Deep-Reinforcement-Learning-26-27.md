@@ -58,3 +58,8 @@ to Proximal Policy Optimization (PPO) and Soft Actor-Critic (SAC).
 
 - [Class Test]({{ site.url }}/downloads/DRL26/class_test.pdf)
 - [Internal 1]({{ site.url }}/downloads/DRL26/Internal1.pdf)
+
+## Regular Final Examination
+
+- [M.Sc. Data Science regular final]({{ site.url }}/downloads/DRL26/Regular_Finals_MScDS.pdf)
+- [MBA regular final]({{ site.url }}/downloads/DRL26/Regular_Finals_MBA.pdf)

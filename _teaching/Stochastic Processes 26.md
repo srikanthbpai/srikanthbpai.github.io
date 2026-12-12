@@ -72,6 +72,11 @@ Emphasis is placed on precise definitions, proofs, examples, and problem-solving
 - [Internal 1]({{ site.url }}/downloads/UGSP26/Internal1.pdf)
 - [Internal 2]({{ site.url }}/downloads/UGSP26/Internal2.pdf)
 
+## Regular Final Examination
+
+- [BA (Economics) regular final]({{ site.url }}/downloads/UGSP26/Regular_Finals_BA.pdf)
+- [M.Sc. Data Science regular final]({{ site.url }}/downloads/UGSP26/Regular_Finals_MScDS.pdf)
+
 ## Interactive coupling demonstration
 
 <div style="width:100%; overflow:hidden;">

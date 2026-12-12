@@ -66,6 +66,10 @@ The textbook is the main reference. Additional problems, notes, or practice shee
 
 - [Internal 1]({{ site.url }}/downloads/Stats26/Internal1.pdf)
 - [Internal 1: Make-up]({{ site.url }}/downloads/Stats26/Internal1_v2.pdf)
+
+## Regular Final Examination
+
+- [BA regular final]({{ site.url }}/downloads/Stats26/Regular_Finals_BA.pdf)
 - [Test 1]({{ site.url }}/downloads/Stats26/Test1.pdf)
 
 ## Remarks
